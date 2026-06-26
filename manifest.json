@@ -1,0 +1,11 @@
+{
+  "id": "qmg",
+  "name": "Quantum Memory Graph",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Store and recall vault knowledge using quantum-optimized memory graphs. #1 on LongMemEval.",
+  "author": "Coinkong",
+  "authorUrl": "https://github.com/Dustin-a11y",
+  "fundingUrl": "",
+  "isDesktopOnly": false
+}
